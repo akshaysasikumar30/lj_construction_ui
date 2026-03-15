@@ -1,38 +1,62 @@
-# lj_construction_ui
+# 🏗️ LJ Constructions – Website
 
-This template should help get you started developing with Vue 3 in Vite.
+A modern construction company website built using **Vue.js**, designed in **Figma**, and finished with some help from **Antigravity** and a little AI assistance.
 
-## Recommended IDE Setup
+Because apparently in 2026 you don't just build buildings — you also build the website for them.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 🚀 Tech Stack
 
-## Recommended Browser Setup
+* **Vue.js** – Frontend framework
+* **Figma** – UI/UX design
+* **Antigravity** – Design & layout assistance
+* **Vercel** – Free deployment
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 🌐 Live Website
 
-## Customize configuration
+Check the project here:
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+🔗 https://ljconstructionsui.vercel.app/
 
-## Project Setup
+## ✨ Features
 
-```sh
+* Minimal black & white theme
+* Responsive design
+* Service sections (Construction, Planning, Estimation)
+* Fast loading UI
+* Clean modern layout
+
+## 🧠 Developer Notes
+
+This project was built with:
+
+* one laptop
+* several cups of coffee
+* design help from Figma
+* deployment magic from Vercel
+* and the quiet realization that **AI is getting suspiciously good at this.**
+
+But until robots start committing code to GitHub themselves…
+
+we ship. 🚀
+
+## ⚙️ Run Locally
+
+Clone the project:
+
+git clone https://github.com/akshaysasikumar30/lj_construction_ui.git
+
+Install dependencies:
+
 npm install
-```
 
-### Compile and Hot-Reload for Development
+Start development server:
 
-```sh
 npm run dev
-```
 
-### Compile and Minify for Production
+## 📦 Deployment
 
-```sh
-npm run build
-```
+Deployed on **Vercel** for fast and free hosting.
+
+---
+
+> Built faster than most construction permits get approved.
